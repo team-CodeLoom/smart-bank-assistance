@@ -1,0 +1,8 @@
+{
+  "name": "Smart Bank Form Assistant 2",
+  "description": "A professional banking assistant designed to help users navigate and complete complex financial forms with ease using Gemini AI.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
